@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Inicio | Guía de Mantenimiento de PC</title>
+
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Roboto&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<!-- ===================== -->
+<!-- BANNER -->
+<!-- ===================== -->
+<header class="header">
+    <img src="banner.gif" alt="Mantenimiento de computadoras" class="banner">
+</header>
+
+<!-- ===================== -->
+<!-- NAVEGACIÓN -->
+<!-- ===================== -->
+<nav id="nav-container">
+    <table id="nav-table">
+        <tr>
+            <td><a href="home.html">🏠 Inicio</a></td>
+            <td><a href="correctivo.html">🛠 Correctivo</a></td>
+            <td><a href="preventivo.html">🛡 Preventivo</a></td>
+            <td><a href="herramientas.html">🔧 Herramientas</a></td>
+            <td><a href="juegos.html">🎮 Juegos</a></td>
+        </tr>
+    </table>
+</nav>
+
+<main>
+<div class="content-preventivo">
+
+<!-- HERO -->
+<section class="hero-preventivo">
+    <h1>Mantenimiento Preventivo</h1>
+    <p class="intro">
+        El mantenimiento preventivo consiste en una serie de acciones planificadas
+        que se realizan periódicamente con el objetivo de evitar fallas,
+        conservar el rendimiento del computador y prolongar su vida útil.
+    </p>
+
+    <img src="portada-preventivo.jpg" alt="Mantenimiento preventivo">
+
+    <button class="btn-principal" id="btnRutina">
+        Ver rutina preventiva
+    </button>
+</section>
+
+<!-- DEFINICIÓN -->
+<section class="seccion">
+    <div class="card-grande">
+        <img src="explicacion-preventivo.jpg">
+        <h2>¿Qué es el mantenimiento preventivo?</h2>
+        <p>
+            El mantenimiento preventivo es un conjunto de procedimientos técnicos
+            que se realizan cuando el equipo aún funciona correctamente, con el
+            propósito de prevenir fallas futuras y reducir la necesidad de
+            mantenimiento correctivo.
+        </p>
+        <p>
+            Este tipo de mantenimiento ayuda a detectar problemas pequeños antes
+            de que se conviertan en daños graves que puedan afectar el hardware
+            o el software del computador.
+        </p>
+    </div>
+</section>
+
+<!-- IMPORTANCIA -->
+<section class="seccion">
+    <div class="card-grande">
+        <img src="importancia-preventivo.jpg">
+        <h2>Importancia del mantenimiento preventivo</h2>
+        <p>
+            Aplicar mantenimiento preventivo de forma regular permite mantener
+            un rendimiento estable del sistema, evitar pérdidas de información
+            y garantizar un uso seguro del equipo.
+        </p>
+        <p>
+            Además, reduce costos a largo plazo, ya que previene reparaciones
+            complejas y reemplazo prematuro de componentes.
+        </p>
+    </div>
+</section>
+
+<!-- TIPOS -->
+<section class="seccion">
+    <h2 class="titulo-centro">Tipos de mantenimiento preventivo</h2>
+
+    <div class="tarjetas">
+        <div class="card">
+            <img src="preventivo-hardware.jpg">
+            <h3>Preventivo de Hardware</h3>
+            <p>
+                Incluye la limpieza interna y externa del computador,
+                revisión de ventiladores, cables, conexiones y componentes
+                físicos para evitar daños por polvo, calor o desgaste.
+            </p>
+        </div>
+
+        <div class="card">
+            <img src="preventivo-software.jpg">
+            <h3>Preventivo de Software</h3>
+            <p>
+                Consiste en la actualización del sistema operativo,
+                instalación de parches de seguridad, uso de antivirus
+                y eliminación de archivos innecesarios.
+            </p>
+        </div>
+
+        <div class="card">
+            <img src="preventivo-usuario.jpg">
+            <h3>Buenas prácticas del usuario</h3>
+            <p>
+                Se refiere al uso adecuado del equipo, apagado correcto,
+                cuidado físico y protección ante variaciones eléctricas.
+            </p>
+        </div>
+    </div>
+</section>
+
+<!-- RUTINA -->
+<section class="seccion pasos" id="rutina">
+    <h2>Rutina preventiva recomendada</h2>
+
+    <div class="tarjetas">
+        <div class="card">
+            <img src="preventivo-paso1.jpg">
+            <h3>Limpieza física</h3>
+            <p>
+                Retirar polvo y suciedad del equipo evita el
+                sobrecalentamiento y mejora la ventilación.
+            </p>
+        </div>
+
+        <div class="card">
+            <img src="preventivo-paso2.jpg">
+            <h3>Actualización del sistema</h3>
+            <p>
+                Mantener el sistema actualizado mejora la seguridad
+                y corrige errores del software.
+            </p>
+        </div>
+
+        <div class="card">
+            <img src="preventivo-paso3.jpg">
+            <h3>Optimización del equipo</h3>
+            <p>
+                Eliminar archivos temporales y programas innecesarios
+                mejora el rendimiento general.
+            </p>
+        </div>
+
+        <div class="card">
+            <img src="preventivo-paso4.jpg">
+            <h3>Revisión general</h3>
+            <p>
+                Revisar el estado del equipo permite detectar
+                posibles fallas antes de que ocurran.
+            </p>
+        </div>
+    </div>
+</section>
+
+<!-- CIERRE -->
+<section class="cta">
+    <h2>Prevenir es cuidar</h2>
+    <p>
+        El mantenimiento preventivo es una práctica fundamental para
+        garantizar el buen funcionamiento del computador, evitar daños
+        inesperados y asegurar una mayor durabilidad del equipo.
+    </p>
+</section>
+
+</div>
+</main>
+
+<script>
+document.getElementById("btnRutina").addEventListener("click", function () {
+    document.getElementById("rutina").scrollIntoView({
+        behavior: "smooth"
+    });
+});
+</script>
+
+</body>
+</html>

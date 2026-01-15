@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mantenimiento Preventivo - Guía PC</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <span class="logo-icon">⚡</span>
+                <span>PC MAINTENANCE</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="home.html">Inicio</a></li>
+                <li><a href="preventivo.html" class="active">Preventivo</a></li>
+                <li><a href="correctivo.html">Correctivo</a></li>
+                <li><a href="herramientas.html">Herramientas</a></li>
+                <li><a href="juegos.html">Juegos</a></li>
+            </ul>
+            <div class="user-welcome" id="userWelcome"></div>
+        </div>
+    </nav>
+
+    <div class="page-header preventivo-header">
+        <h1 class="page-title">🛡️ Mantenimiento Preventivo</h1>
+        <p class="page-subtitle">Prevenir es mejor que reparar</p>
+    </div>
+
+    <main class="container">
+        <section class="content-section">
+            <div class="intro-box">
+                <h2>¿Qué es el Mantenimiento Preventivo?</h2>
+                <p>Es el conjunto de actividades planificadas y periódicas que se realizan en un equipo de cómputo para prevenir fallos, optimizar el rendimiento y extender su vida útil. Se realiza de forma programada, incluso cuando el equipo funciona correctamente.</p>
+            </div>
+
+            <div class="accordion">
+                <div class="accordion-item">
+                    <button class="accordion-header" onclick="toggleAccordion(this)">
+                        <span>🧹 1. Limpieza Física del Hardware</span>
+                        <span class="accordion-icon">+</span>
+                    </button>
+                    <div class="accordion-content">
+                        <h3>Objetivos:</h3>
+                        <ul>
+                            <li>Eliminar polvo y suciedad que obstruyen la ventilación</li>
+                            <li>Prevenir sobrecalentamiento de componentes</li>
+                            <li>Mejorar la estética y funcionamiento del equipo</li>
+                        </ul>
+                        <h3>Procedimiento:</h3>
+                        <div class="steps">
+                            <div class="step">
+                                <div class="step-number">1</div>
+                                <div class="step-content">
+                                    <strong>Preparación:</strong> Apagar el equipo, desconectar todos los cables y trabajar en un área limpia y ventilada.
+                                </div>
+                            </div>
+                            <div class="step">
+                                <div class="step-number">2</div>
+                                <div class="step-content">
+                                    <strong>Exterior:</strong> Limpiar carcasa con paño de microfibra ligeramente húmedo. No usar productos abrasivos.
+                                </div>
+                            </div>
+                            <div class="step">
+                                <div class="step-number">3</div>
+                                <div class="step-content">
+                                    <strong>Interior:</strong> Abrir el gabinete, usar aire comprimido para eliminar polvo de ventiladores, disipadores y ranuras.
+                                </div>
+                            </div>
+                            <div class="step">
+                                <div class="step-number">4</div>
+                                <div class="step-content">
+                                    <strong>Componentes críticos:</strong> Limpiar con cuidado RAM, tarjeta gráfica y conectores. Usar brocha antiestática si es necesario.
+                                </div>
+                            </div>
+                            <div class="step">
+                                <div class="step-number">5</div>
+                                <div class="step-content">
+                                    <strong>Verificación:</strong> Asegurar que todos los componentes estén bien conectados antes de cerrar.
+                                </div>
+                            </div>
+                        </div>
+                        <div class="warning-box">
+                            <strong>⚠️ Precauciones:</strong> Nunca usar aspiradora directamente, puede generar electricidad estática. Mantener el aire comprimido a 15-20 cm de distancia.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="accordion-item">
+                    <button class="accordion-header" onclick="toggleAccordion(this)">
+                        <span>🔄 2. Actualización de Software y Drivers</span>
+                        <span class="accordion-icon">+</span>
+                    </button>
+                    <div class="accordion-content">
+                        <h3>Importancia:</h3>
+                        <p>Las actualizaciones corrigen vulnerabilidades de seguridad, mejoran la compatibilidad, añaden nuevas funciones y optimizan el rendimiento del sistema.</p>
+                        <h3>Qué actualizar:</h3>
+                        <div class="update-grid">
+                            <div class="update-card">
+                                <h4>🖥️ Sistema Operativo</h4>
+                                <p><strong>Windows:</strong> Windows Update (Settings > Update & Security)</p>
+                                <p><strong>Frecuencia:</strong> Semanal (automático recomendado)</p>
+                            </div>
+                            <div class="update-card">
+                                <h4>🎮 Drivers de Gráficos</h4>
+                                <p><strong>NVIDIA:</strong> GeForce Experience</p>
+                                <p><strong>AMD:</strong> Radeon Software</p>
+                                <p><strong>Frecuencia:</strong> Mensual</p>
+                            </div>
+                            <div class="update-card">
+                                <h4>⚙️ Drivers de Chipset</h4>
+                                <p>Desde el sitio web del fabricante de la placa madre (ASUS, MSI, Gigabyte, etc.)</p>
+                                <p><strong>Frecuencia:</strong> Trimestral</p>
+                            </div>
+                            <div class="update-card">
+                                <h4>🛡️ Antivirus y Seguridad</h4>
+                                <p>Windows Defender o antivirus de terceros</p>
+                                <p><strong>Frecuencia:</strong> Diaria (automático)</p>
+                            </div>
+                        </div>
+                        <h3>Proceso recomendado:</h3>
+                        <ol>
+                            <li>Crear punto de restauración antes de actualizar</li>
+                            <li>Descargar actualizaciones solo de fuentes oficiales</li>
+                            <li>Leer las notas de versión</li>
+                            <li>Reiniciar el sistema después de instalar</li>
+                            <li>Verificar que todo funcione correctamente</li>
+                        </ol>
+                    </div>
+                </div>
+
+                <div class="accordion-item">
+                    <button class="accordion-header" onclick="toggleAccordion(this)">
+                        <span>💾 3. Desfragmentación y Optimización de Disco</span>
+                        <span class="accordion-icon">+</span>
+                    </button>
+                    <div class="accordion-content">
+                        <h3>¿Qué es la desfragmentación?</h3>
+                        <p>Es el proceso de reorganizar los archivos fragmentados en el disco duro para que estén almacenados de forma continua, mejorando los tiempos de acceso y lectura.</p>
+                        <div class="info-columns">
+                            <div class="info-col">
+                                <h4>📀 Para discos HDD (mecánicos):</h4>
+                                <ul>
+                                    <li><strong>Herramienta:</strong> Desfragmentar y optimizar unidades (Windows)</li>
+                                    <li><strong>Frecuencia:</strong> Mensual</li>
+                                    <li><strong>Beneficio:</strong> Mejora notablemente la velocidad</li>
+                                </ul>
+                                <p><strong>Cómo hacerlo:</strong></p>
+                                <ol>
+                                    <li>Buscar "Desfragmentar" en Windows</li>
+                                    <li>Seleccionar unidad a optimizar</li>
+                                    <li>Clic en "Optimizar"</li>
+                                    <li>Esperar a que termine el proceso</li>
+                                </ol>
+                            </div>
+                            <div class="info-col">
+                                <h4>⚡ Para discos SSD (sólidos):</h4>
+                                <ul>
+                                    <li><strong>NO desfragmentar:</strong> Reduce su vida útil</li>
+                                    <li><strong>Usar TRIM:</strong> Optimización automática de Windows</li>
+                                    <li><strong>Frecuencia:</strong> Automático</li>
+                                </ul>
+                                <p><strong>Verificar TRIM:</strong></p>
+                                <ol>
+                                    <li>Abrir CMD como administrador</li>
+                                    <li>Escribir: <code>fsutil behavior query DisableDeleteNotify</code></li>
+                                    <li>Si devuelve "0", TRIM está activo</li>
+                                </ol>
+                            </div>
+                        </div>
+                        <h3>Otras optimizaciones:</h3>
+                        <ul>
+                            <li><strong>Liberador de espacio:</strong> Eliminar archivos temporales y basura (Settings > System > Storage)</li>
+                            <li><strong>Desinstalar programas:</strong> Remover software que no uses</li>
+                            <li><strong>Deshabilitar programas de inicio:</strong> Task Manager > Startup (mejora tiempo de arranque)</li>
+                            <li><strong>Limpiar registro:</strong> Usar CCleaner con precaución</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="accordion-item">
+                    <button class="accordion-header" onclick="toggleAccordion(this)">
+                        <span>💼 4. Respaldos Periódicos de Datos</span>
+                        <span class="accordion-icon">+</span>
+                    </button>
+                    <div class="accordion-content">
+                        <h3>Regla 3-2-1 de Respaldo:</h3>
+                        <div class="backup-rule">
+                            <div class="backup-item">
+                                <div class="backup-number">3</div>
+                                <p>Tener <strong>3 copias</strong> de tus datos</p>
+                            </div>
+                            <div class="backup-item">
+                                <div class="backup-number">2</div>
+                                <p>En <strong>2 tipos diferentes</strong> de medios</p>
+                            </div>
+                            <div class="backup-item">
+                                <div class="backup-number">1</div>
+                                <p><strong>1 copia externa</strong> (fuera de casa/oficina)</p>
+                            </div>
+                        </div>
+                        <h3>Métodos de respaldo:</h3>
+                        <div class="backup-methods">
+                            <div class="method-card">
+                                <h4>☁️ Nube (Cloud)</h4>
+                                <p><strong>Servicios:</strong> Google Drive, OneDrive, Dropbox, iCloud</p>
+                                <p><strong>Ventajas:</strong> Acceso desde cualquier lugar, automático, protegido contra daños físicos</p>
+                                <p><strong>Desventajas:</strong> Requiere internet, espacio limitado en planes gratuitos</p>
+                            </div>
+                            <div class="method-card">
+                                <h4>💿 Disco Externo</h4>
+                                <p><strong>Tipos:</strong> HDD externo, SSD portátil, NAS</p>
+                                <p><strong>Ventajas:</strong> Gran capacidad, control total, rápido</p>
+                                <p><strong>Desventajas:</strong> Puede dañarse físicamente, requiere actualización manual</p>
+                            </div>
+                            <div class="method-card">
+                                <h4>🖥️ Imagen del Sistema</h4>
+                                <p><strong>Herramientas:</strong> Windows Backup, Acronis, Macrium Reflect</p>
+                                <p><strong>Ventajas:</strong> Recuperación completa del sistema</p>
+                                <p><strong>Frecuencia:</strong> Mensual o antes de cambios importantes</p>
+                            </div>
+                        </div>
+                        <h3>Qué respaldar:</h3>
+                        <ul>
+                            <li>✓ Documentos personales y de trabajo</li>
+                            <li>✓ Fotos y videos familiares</li>
+                            <li>✓ Proyectos y trabajos universitarios</li>
+                            <li>✓ Configuraciones importantes</li>
+                            <li>✓ Bases de datos y archivos críticos</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="accordion-item">
+                    <button class="accordion-header" onclick="toggleAccordion(this)">
+                        <span>🌡️ 5. Monitoreo de Temperatura y Rendimiento</span>
+                        <span class="accordion-icon">+</span>
+                    </button>
+                    <div class="accordion-content">
+                        <h3>¿Por qué monitorear?</h3>
+                        <p>El sobrecalentamiento es una de las principales causas de fallos en componentes. Un monitoreo regular permite detectar problemas antes de que causen daños permanentes.</p>
+                        <h3>Temperaturas normales:</h3>
+                        <div class="temp-table">
+                            <table>
+                                <thead>
+                                    <tr>
+                                        <th>Componente</th>
+                                        <th>Idle (reposo)</th>
+                                        <th>Carga</th>
+                                        <th>Crítico</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td>CPU</td>
+                                        <td>30-45°C</td>
+                                        <td>60-80°C</td>
+                                        <td>&gt;90°C</td>
+                                    </tr>
+                                    <tr>
+                                        <td>GPU</td>
+                                        <td>30-50°C</td>
+                                        <td>65-85°C</td>
+                                        <td>&gt;95°C</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Disco HDD</td>
+                                        <td>25-35°C</td>
+                                        <td>35-45°C</td>
+                                        <td>&gt;50°C</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Disco SSD</td>
+                                        <td>30-40°C</td>
+                                        <td>40-60°C</td>
+                                        <td>&gt;70°C</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                        <h3>Software de monitoreo:</h3>
+                        <ul>
+                            <li><strong>HWMonitor:</strong> Temperaturas completas del sistema</li>
+                            <li><strong>CPU-Z / GPU-Z:</strong> Información detallada de CPU y GPU</li>
+                            <li><strong>CrystalDiskInfo:</strong> Salud y temperatura de discos</li>
+                            <li><strong>MSI Afterburner:</strong> Monitoreo en tiempo real durante juegos</li>
+                            <li><strong>Core Temp:</strong> Temperatura por núcleo del CPU</li>
+                        </ul>
+                        <h3>Acciones preventivas:</h3>
+                        <ul>
+                            <li>✓ Verificar que todos los ventiladores funcionen correctamente</li>
+                            <li>✓ Limpiar polvo de disipadores cada 3-6 meses</li>
+                            <li>✓ Renovar pasta térmica cada 1-2 años</li>
+                            <li>✓ Asegurar buena ventilación del gabinete</li>
+                            <li>✓ No obstruir las entradas/salidas de aire</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="video-section">
+            <h2 class="section-title">Video Tutorial - Mantenimiento Preventivo</h2>
+            <div class="video-container">
+                <iframe width="100%" height="500" src="https://www.youtube.com/embed/LIO0kV_belw" title="Mantenimiento Preventivo" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+            </div>
+        </section>
+
+        <section class="checklist-section">
+            <h2 class="section-title">📋 Checklist Preventivo Mensual</h2>
+            <div class="checklist">
+                <label class="checklist-item">
+                    <input type="checkbox">
+                    <span>Limpieza externa del equipo</span>
+                </label>
+                <label class="checklist-item">
+                    <input type="checkbox">
+                    <span>Verificar actualizaciones del sistema</span>
+                </label>
+                <label class="checklist-item">
+                    <input type="checkbox">
+                    <span>Actualizar drivers importantes</span>
+                </label>
+                <label class="checklist-item">
+                    <input type="checkbox">
+                    <span>Desfragmentar disco (solo HDD)</span>
+                </label>
+                <label class="checklist-item">
+                    <input type="checkbox">
+                    <span>Liberar espacio en disco</span>
+                </label>
+                <label class="checklist-item">
+                    <input type="checkbox">
+                    <span>Realizar respaldo de datos importantes</span>
+                </label>
+                <label class="checklist-item">
+                    <input type="checkbox">
+                    <span>Monitorear temperaturas</span>
+                </label>
+                <label class="checklist-item">
+                    <input type="checkbox">
+                    <span>Verificar funcionamiento de ventiladores</span>
+                </label>
+                <label class="checklist-item">
+                    <input type="checkbox">
+                    <span>Escaneo completo de antivirus</span>
+                </label>
+                <label class="checklist-item">
+                    <input type="checkbox">
+                    <span>Revisar programas de inicio</span>
+                </label>
+            </div>
+        </section>
+
+        <div class="navigation-buttons">
+            <a href="home.html" class="nav-btn">← Volver al Inicio</a>
+            <a href="correctivo.html" class="nav-btn">Mantenimiento Correctivo →</a>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <p>Universidad Dolores Sucre - Proyecto de Grado 2026</p>
+        <p>Christopher Rodriguez • Axel Bajaña • Jeremy Mero</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Correctivo | Guía de Mantenimiento de PC</title>
+
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Roboto&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<header class="header">
+    <img src="banner.gif" alt="Mantenimiento de computadoras" class="banner">
+</header>
+
+<nav id="nav-container">
+    <table id="nav-table">
+        <tr>
+            <td><a href="home.html">🏠 Inicio</a></td>
+            <td><a href="correctivo.html" class="active">🛠 Correctivo</a></td>
+            <td><a href="preventivo.html">🛡 Preventivo</a></td>
+            <td><a href="herramientas.html">🔧 Herramientas</a></td>
+            <td><a href="juegos.html">🎮 Juegos</a></td>
+        </tr>
+    </table>
+</nav>
+
+<main>
+
+<!-- HERO -->
+<section class="hero-correctivo">
+    <div class="hero-texto">
+        <h1>Mantenimiento Correctivo</h1>
+        <p>
+            Aprende a identificar y solucionar fallas reales en una computadora
+            mediante una guía interactiva, visual y educativa.
+        </p>
+        <button class="btn-principal" id="btnGuia">Iniciar guía interactiva</button>
+    </div>
+
+    <div class="hero-imagen">
+        <img src="portadadelcorrectivo.jpg" alt="Mantenimiento correctivo">
+        <p>
+            El mantenimiento correctivo se aplica cuando el equipo ya presenta
+            una falla que impide su funcionamiento normal.
+        </p>
+    </div>
+</section>
+
+<!-- QUÉ ES -->
+<section class="seccion">
+    <div class="card-grande">
+        <img src="explicacion-que-es-correctivo.jpg">
+        <h2>¿Qué es el mantenimiento correctivo?</h2>
+        <p>
+            Es el conjunto de acciones técnicas que se realizan después de que
+            ocurre una falla en la computadora.
+        </p>
+        <p>
+            Su finalidad es identificar el origen del problema, corregirlo de
+            forma segura y garantizar que el equipo vuelva a operar correctamente.
+        </p>
+    </div>
+</section>
+
+<!-- TIPOS -->
+<section class="seccion tarjetas">
+
+    <div class="card">
+        <img src="correctivo-hardware.jpg">
+        <h3>Correctivo de Hardware</h3>
+        <p>
+            Este tipo de mantenimiento se enfoca en los componentes físicos del
+            computador como la memoria RAM, disco duro, fuente de poder o placa madre.
+        </p>
+        <p>
+            Incluye la reparación o sustitución de piezas dañadas.
+        </p>
+    </div>
+
+    <div class="card">
+        <img src="correctivo-software.jpg">
+        <h3>Correctivo de Software</h3>
+        <p>
+            Se realiza cuando existen errores en el sistema operativo, programas
+            defectuosos o presencia de virus.
+        </p>
+        <p>
+            Generalmente incluye reinstalaciones, actualizaciones o limpieza del sistema.
+        </p>
+    </div>
+
+    <div class="card">
+        <img src="casos-correctivo.jpg">
+        <h3>Casos Prácticos</h3>
+        <p>
+            Los casos prácticos permiten analizar situaciones reales donde una
+            computadora presenta fallas.
+        </p>
+        <p>
+            Ayudan a aplicar la teoría aprendida en escenarios reales.
+        </p>
+    </div>
+
+</section>
+
+<!-- PROCESO -->
+<section class="seccion pasos" id="guia">
+    <h2>Proceso de mantenimiento correctivo</h2>
+
+    <div class="tarjetas">
+
+        <div class="card">
+            <img src="paso1-correctivo.jpg">
+            <h3>Paso 1: Identificación</h3>
+            <p>
+                Se analizan los síntomas del equipo para detectar el tipo de falla,
+                ya sea de hardware o software.
+            </p>
+        </div>
+
+        <div class="card">
+            <img src="paso2-correctivo.jpg">
+            <h3>Paso 2: Seguridad</h3>
+            <p>
+                Se apaga y desconecta el equipo para evitar daños eléctricos
+                y proteger al técnico durante la revisión.
+            </p>
+        </div>
+
+        <div class="card">
+            <img src="paso3-correctivo.jpg">
+            <h3>Paso 3: Reparación</h3>
+            <p>
+                Se repara o reemplaza el componente defectuoso o se corrige
+                el error del software detectado.
+            </p>
+        </div>
+
+        <div class="card">
+            <img src="paso4-correctivo.jpg">
+            <h3>Paso 4: Comprobación</h3>
+            <p>
+                Se enciende el equipo para verificar que la falla fue solucionada
+                y que el sistema funciona correctamente.
+            </p>
+        </div>
+
+    </div>
+</section>
+
+<!-- FINAL -->
+<section class="cta">
+    <h2>¡Has completado la guía!</h2>
+    <p>
+        Con esta información ya puedes comprender cómo se realiza un mantenimiento
+        correctivo y aplicarlo de manera responsable y segura.
+    </p>
+</section>
+
+</main>
+<script>
+    document.getElementById("btnGuia").addEventListener("click", function () {
+        document.getElementById("guia").scrollIntoView({
+            behavior: "smooth"
+        });
+    });
+</script>
+
+</body>
+</html>
+
+
+
